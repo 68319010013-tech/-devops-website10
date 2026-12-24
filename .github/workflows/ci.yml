@@ -14,9 +14,11 @@ jobs:
       - name: Checkout Source Code 
         uses: actions/checkout@v4 
  
-- name: Setup Node.js 
-uses: actions/setup-node@v4 
-with: 
-node-version: 22 - name: Install HTML Validator 
-run: npm install -g html-validate - name: Validate HTML 
-run: html-validate index.html 
+      - name: Setup Node.js 
+        uses: actions/setup-node@v4 
+        with: 
+         node-version: 22 
+      - name: Install HTML Validator 
+        run: npm install -g html-validate 
+      - name: Validate HTML 
+        run: html-validate index.html 
